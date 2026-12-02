@@ -135,8 +135,9 @@ if [[ $- == *i* && -z "${PHYSCODE_AUTOSTART:-}" ]]; then
         if cd "$HOME"; then
             PHYSCODE_AUTOSTART=1 pixi shell \
                 --change-ps1 false \
-		--frozen \
+		        --frozen \
                 --manifest-path "$HOME/PhysCode/pixi.toml"
+            exit
         fi
     fi
 fi
